@@ -1,0 +1,5 @@
+The basic program works. Some possible extentions / extras:
+
+- Make a nice GUI to interact with.
+- Allow the computer to take a code, user to guess
+    UPDATE: Created Modes.py where the two different modes will come. Move the code from main.py to here.

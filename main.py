@@ -1,0 +1,3 @@
+import Modes
+
+Modes.playMasterMind()
